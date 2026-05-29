@@ -26,7 +26,9 @@
 #include <string.h>
 #include <sys/errno.h>
 
-#include "mbedtls/aes.h"
+#define MBEDTLS_DECLARE_PRIVATE_IDENTIFIERS
+#include "mbedtls/compat-3-crypto.h"
+#include "mbedtls/private/aes.h"
 #include "esp_log.h"
 
 #include "esp_mfi_aes.h"
